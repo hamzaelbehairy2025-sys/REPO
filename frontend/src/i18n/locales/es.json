@@ -1,0 +1,120 @@
+{
+  "nav": {
+    "home": "Inicio", "products": "Productos", "services": "Servicios Personalizados",
+    "about": "Acerca de", "cart": "Carrito", "login": "Iniciar Sesión",
+    "logout": "Cerrar Sesión", "dashboard": "Panel", "admin": "Panel Admin",
+    "myOrders": "Mis Pedidos", "profile": "Perfil"
+  },
+  "hero": {
+    "badge": "Configuraciones Premium de Servidor Minecraft",
+    "title": "Lanza Tu", "titleHighlight": "Servidor Minecraft",
+    "titleEnd": "Ideal Hoy", "subtitle": "Configuraciones de servidor profesionales y listas para usar. Desde survival hasta facciones — construimos lo que los jugadores aman.",
+    "cta": "Ver Servidores", "ctaSecondary": "Configuración Personalizada",
+    "statsServers": "Servidores Vendidos", "statsCustomers": "Clientes Satisfechos",
+    "statsRating": "Valoración Media", "statsSupport": "Soporte"
+  },
+  "products": {
+    "title": "Configuraciones de Servidor", "subtitle": "Configuraciones de servidor Minecraft listas para implementar",
+    "search": "Buscar servidores...", "filter": "Filtrar", "sortBy": "Ordenar por",
+    "noResults": "No se encontraron productos", "noResultsDesc": "Intenta ajustar tu búsqueda o filtros",
+    "loading": "Cargando productos...", "addToCart": "Añadir al Carrito",
+    "buyNow": "Comprar Ahora", "viewDetails": "Ver Detalles",
+    "price": "Precio", "rating": "Valoración", "reviews": "reseñas", "sales": "ventas",
+    "featured": "Destacado", "sale": "Oferta", "new": "Nuevo",
+    "players": "Jugadores", "version": "Versión", "category": "Categoría",
+    "allCategories": "Todas las Categorías", "priceRange": "Rango de Precio",
+    "minPrice": "Precio Mínimo", "maxPrice": "Precio Máximo",
+    "sortNewest": "Más Nuevos", "sortOldest": "Más Antiguos",
+    "sortPriceAsc": "Precio: Menor a Mayor", "sortPriceDesc": "Precio: Mayor a Menor",
+    "sortPopular": "Más Popular", "sortRating": "Mejor Valorado",
+    "page": "Página", "of": "de", "showing": "Mostrando", "results": "resultados",
+    "type": { "premade": "Configuración Lista", "custom": "Servicio Personalizado", "plugin": "Plugin", "map": "Mapa", "texture_pack": "Pack de Texturas", "service": "Servicio" }
+  },
+  "product": {
+    "description": "Descripción", "specifications": "Especificaciones", "reviews": "Reseñas",
+    "related": "Productos Relacionados", "includes": "Qué Incluye", "requirements": "Requisitos",
+    "download": "Descargar", "downloadLimit": "Límite de descarga", "writeReview": "Escribir Reseña",
+    "yourRating": "Tu Valoración", "reviewTitle": "Título de la Reseña",
+    "reviewContent": "Comparte tu experiencia...", "submitReview": "Enviar Reseña",
+    "noReviews": "Sin reseñas aún. ¡Sé el primero!", "verifiedPurchase": "Compra Verificada",
+    "helpful": "Útil", "reportReview": "Reportar", "share": "Compartir",
+    "addedToCart": "¡Añadido al carrito!", "outOfStock": "Sin Stock",
+    "images": "Imágenes del Producto", "fileSize": "Tamaño del Archivo", "format": "Formato"
+  },
+  "cart": {
+    "title": "Tu Carrito", "empty": "Tu carrito está vacío",
+    "emptyDesc": "Explora nuestras configuraciones y añade artículos", "browseProducts": "Ver Productos",
+    "item": "artículo", "items": "artículos", "remove": "Eliminar",
+    "subtotal": "Subtotal", "total": "Total", "checkout": "Proceder al Pago",
+    "continueShopping": "Continuar Comprando", "promoCode": "Código Promocional",
+    "apply": "Aplicar", "discount": "Descuento"
+  },
+  "checkout": {
+    "title": "Pago", "orderSummary": "Resumen del Pedido", "payment": "Pago",
+    "payNow": "Pagar Ahora", "processing": "Procesando...",
+    "success": "¡Pago Exitoso!", "successDesc": "Tu pedido ha sido confirmado.",
+    "cancel": "Pago Cancelado", "cancelDesc": "Tu pago fue cancelado.",
+    "viewOrders": "Ver Mis Pedidos", "continueShopping": "Continuar Comprando",
+    "securePayment": "Pago seguro con Stripe", "moneyBack": "Garantía de 30 días"
+  },
+  "auth": {
+    "signIn": "Iniciar Sesión", "signUp": "Registrarse",
+    "email": "Correo Electrónico", "password": "Contraseña", "username": "Nombre de usuario",
+    "forgotPassword": "¿Olvidaste tu contraseña?", "noAccount": "¿No tienes cuenta?",
+    "haveAccount": "¿Ya tienes cuenta?", "orContinueWith": "O continúa con",
+    "google": "Continuar con Google", "discord": "Continuar con Discord",
+    "terms": "Al registrarte, aceptas nuestros Términos y Política de Privacidad",
+    "loginSuccess": "¡Bienvenido de nuevo!", "registerSuccess": "¡Cuenta creada exitosamente!",
+    "logoutSuccess": "Sesión cerrada", "emailRequired": "El correo es requerido",
+    "passwordRequired": "La contraseña es requerida", "invalidEmail": "Correo inválido",
+    "passwordTooShort": "Mínimo 8 caracteres", "adminOnly": "Solo acceso admin"
+  },
+  "admin": {
+    "dashboard": "Panel de Administración", "overview": "Resumen", "products": "Productos",
+    "orders": "Pedidos", "users": "Usuarios", "uploads": "Subir Producto",
+    "totalProducts": "Total Productos", "totalOrders": "Total Pedidos",
+    "totalUsers": "Total Usuarios", "totalRevenue": "Ingresos Totales",
+    "recentOrders": "Pedidos Recientes", "topProducts": "Productos Destacados",
+    "uploadProduct": "Subir Nuevo Producto", "productTitle": "Título del Producto",
+    "productDesc": "Descripción", "productPrice": "Precio (USD)",
+    "productType": "Tipo de Producto", "productCategory": "Categoría",
+    "productImages": "Imágenes del Producto (mín. 5)", "productFile": "Archivo del Servidor (ZIP)",
+    "dragImages": "Arrastra imágenes aquí", "dragFile": "Arrastra el archivo ZIP aquí",
+    "imagesRequired": "Se requieren al menos 5 imágenes", "publish": "Publicar Producto",
+    "saveDraft": "Guardar Borrador", "deleteProduct": "Eliminar Producto",
+    "confirmDelete": "¿Estás seguro de eliminar este producto?",
+    "productPublished": "¡Producto publicado!", "productSaved": "Guardado como borrador",
+    "serverVersion": "Versión del Servidor", "tags": "Etiquetas",
+    "tagsPlaceholder": "survival, pvp, facciones...", "specifications": "Especificaciones",
+    "maxPlayers": "Máx. Jugadores", "ramRequired": "RAM Requerida",
+    "isFeatured": "Producto Destacado", "salePrice": "Precio de Oferta", "isOnSale": "En Oferta"
+  },
+  "orders": {
+    "title": "Mis Pedidos", "orderNumber": "Pedido #", "date": "Fecha",
+    "status": "Estado", "total": "Total", "items": "Artículos", "download": "Descargar",
+    "noOrders": "Sin pedidos aún", "noOrdersDesc": "Tus compras aparecerán aquí",
+    "status_pending": "Pendiente", "status_processing": "Procesando",
+    "status_completed": "Completado", "status_cancelled": "Cancelado", "status_refunded": "Reembolsado",
+    "viewOrder": "Ver Pedido", "cancel": "Cancelar Pedido"
+  },
+  "footer": {
+    "tagline": "El marketplace #1 para servidores Minecraft premium",
+    "products": "Productos", "premadeServers": "Servidores Listos",
+    "customServices": "Servicios Personalizados", "plugins": "Plugins y Configs", "maps": "Mapas",
+    "support": "Soporte", "faq": "Preguntas Frecuentes", "contact": "Contacto",
+    "discord": "Servidor Discord", "refunds": "Política de Reembolso",
+    "legal": "Legal", "terms": "Términos de Servicio", "privacy": "Política de Privacidad",
+    "cookies": "Política de Cookies", "rights": "Todos los derechos reservados",
+    "madeWith": "Construido para la comunidad Minecraft"
+  },
+  "common": {
+    "loading": "Cargando...", "error": "Algo salió mal", "retry": "Intentar de nuevo",
+    "close": "Cerrar", "save": "Guardar", "cancel": "Cancelar", "confirm": "Confirmar",
+    "delete": "Eliminar", "edit": "Editar", "view": "Ver", "back": "Volver",
+    "next": "Siguiente", "previous": "Anterior", "search": "Buscar", "clear": "Limpiar",
+    "apply": "Aplicar", "reset": "Restablecer", "all": "Todo", "none": "Ninguno",
+    "yes": "Sí", "no": "No", "or": "o", "and": "y", "from": "desde", "to": "hasta",
+    "free": "Gratis", "perPage": "por página", "currency": "$",
+    "language": "Idioma", "theme": "Tema", "dark": "Oscuro", "light": "Claro"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "الرئيسية", "products": "المنتجات", "services": "الخدمات المخصصة",
+    "about": "حول", "cart": "السلة", "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج", "dashboard": "لوحة التحكم", "admin": "لوحة الإدارة",
+    "myOrders": "طلباتي", "profile": "الملف الشخصي"
+  },
+  "hero": {
+    "badge": "إعدادات خادم ماينكرافت المتميزة",
+    "title": "أطلق خادم", "titleHighlight": "ماينكرافت", "titleEnd": "أحلامك اليوم",
+    "subtitle": "إعدادات خوادم احترافية جاهزة للنشر. من البقاء إلى الفصائل — نبني ما يحبه اللاعبون.",
+    "cta": "تصفح الخوادم", "ctaSecondary": "إعداد مخصص",
+    "statsServers": "خادم مباع", "statsCustomers": "عميل سعيد",
+    "statsRating": "متوسط التقييم", "statsSupport": "دعم"
+  },
+  "products": {
+    "title": "إعدادات الخوادم", "subtitle": "إعدادات خادم ماينكرافت جاهزة للنشر",
+    "search": "ابحث عن الخوادم...", "filter": "تصفية", "sortBy": "ترتيب حسب",
+    "noResults": "لا توجد منتجات", "noResultsDesc": "جرب تعديل بحثك أو الفلاتر",
+    "loading": "جاري التحميل...", "addToCart": "أضف إلى السلة",
+    "buyNow": "اشتر الآن", "viewDetails": "عرض التفاصيل",
+    "price": "السعر", "rating": "التقييم", "reviews": "مراجعات", "sales": "مبيعات",
+    "featured": "مميز", "sale": "تخفيض", "new": "جديد",
+    "players": "اللاعبون", "version": "الإصدار", "category": "الفئة",
+    "allCategories": "جميع الفئات", "priceRange": "نطاق السعر",
+    "minPrice": "أدنى سعر", "maxPrice": "أعلى سعر",
+    "sortNewest": "الأحدث", "sortOldest": "الأقدم",
+    "sortPriceAsc": "السعر: من الأقل للأعلى", "sortPriceDesc": "السعر: من الأعلى للأقل",
+    "sortPopular": "الأكثر شعبية", "sortRating": "الأعلى تقييماً",
+    "page": "صفحة", "of": "من", "showing": "عرض", "results": "نتائج",
+    "type": { "premade": "إعداد جاهز", "custom": "خدمة مخصصة", "plugin": "إضافة", "map": "خريطة", "texture_pack": "حزمة نسيج", "service": "خدمة" }
+  },
+  "cart": {
+    "title": "سلة التسوق", "empty": "سلتك فارغة",
+    "emptyDesc": "استكشف إعدادات الخوادم وأضف عناصر", "browseProducts": "تصفح المنتجات",
+    "item": "عنصر", "items": "عناصر", "remove": "إزالة",
+    "subtotal": "المجموع الفرعي", "total": "الإجمالي", "checkout": "إتمام الشراء",
+    "continueShopping": "مواصلة التسوق", "promoCode": "رمز الترويج",
+    "apply": "تطبيق", "discount": "خصم"
+  },
+  "auth": {
+    "signIn": "تسجيل الدخول", "signUp": "إنشاء حساب",
+    "email": "البريد الإلكتروني", "password": "كلمة المرور", "username": "اسم المستخدم",
+    "forgotPassword": "نسيت كلمة المرور؟", "noAccount": "ليس لديك حساب؟",
+    "haveAccount": "لديك حساب بالفعل؟", "orContinueWith": "أو تابع مع",
+    "google": "تابع مع Google", "discord": "تابع مع Discord",
+    "terms": "بالتسجيل، توافق على شروط الخدمة وسياسة الخصوصية",
+    "loginSuccess": "مرحباً بعودتك!", "registerSuccess": "تم إنشاء الحساب بنجاح!",
+    "logoutSuccess": "تم تسجيل الخروج"
+  },
+  "orders": {
+    "title": "طلباتي", "orderNumber": "طلب رقم", "date": "التاريخ",
+    "status": "الحالة", "total": "الإجمالي", "items": "العناصر", "download": "تحميل",
+    "noOrders": "لا توجد طلبات بعد", "noOrdersDesc": "ستظهر مشترياتك هنا",
+    "status_pending": "قيد الانتظار", "status_processing": "جاري المعالجة",
+    "status_completed": "مكتمل", "status_cancelled": "ملغي", "status_refunded": "مسترد",
+    "viewOrder": "عرض الطلب", "cancel": "إلغاء الطلب"
+  },
+  "footer": {
+    "tagline": "أفضل سوق لإعدادات خوادم ماينكرافت المتميزة",
+    "products": "المنتجات", "premadeServers": "خوادم جاهزة",
+    "customServices": "خدمات مخصصة", "plugins": "الإضافات والإعدادات", "maps": "الخرائط",
+    "support": "الدعم", "faq": "الأسئلة الشائعة", "contact": "تواصل معنا",
+    "discord": "خادم Discord", "refunds": "سياسة الاسترداد",
+    "legal": "قانوني", "terms": "شروط الخدمة", "privacy": "سياسة الخصوصية",
+    "cookies": "سياسة الكوكيز", "rights": "جميع الحقوق محفوظة",
+    "madeWith": "مبني لمجتمع ماينكرافت"
+  },
+  "common": {
+    "loading": "جاري التحميل...", "error": "حدث خطأ ما", "retry": "حاول مجدداً",
+    "close": "إغلاق", "save": "حفظ", "cancel": "إلغاء", "confirm": "تأكيد",
+    "delete": "حذف", "edit": "تعديل", "view": "عرض", "back": "رجوع",
+    "next": "التالي", "previous": "السابق", "search": "بحث", "clear": "مسح",
+    "apply": "تطبيق", "reset": "إعادة تعيين", "all": "الكل", "none": "لا شيء",
+    "yes": "نعم", "no": "لا", "or": "أو", "and": "و", "from": "من", "to": "إلى",
+    "free": "مجاني", "perPage": "في الصفحة", "currency": "$",
+    "language": "اللغة", "theme": "المظهر", "dark": "داكن", "light": "فاتح"
+  }
+}
